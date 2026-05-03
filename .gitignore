@@ -1,0 +1,8 @@
+fly-in.subject.pdf
+.venv/
+.env
+__pycache__
+*.pyc
+.mypy_cache/
+output/
+.pytest_cache/
